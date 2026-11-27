@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artaza-gules.vercel.app/sitemap.xml
